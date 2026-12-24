@@ -1,9 +1,10 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f6f9;
-  color: #333;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #fff0f6 0%, #ffe3ec 100%);
+  color: #4a2c38;
   margin: 0;
-  padding: 20px;
+  padding: 30px 20px;
+  min-height: 100vh;
 }
 
 .container {
@@ -13,44 +14,63 @@ body {
 
 h1 {
   text-align: center;
-  color: #2c3e50;
+  color: #d63384;
+  font-size: 2rem;
+  margin-bottom: 25px;
 }
 
 .card {
   background: white;
-  padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 24px 28px;
+  margin-bottom: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(214, 51, 132, 0.12);
+  border: 1px solid #f8d7e6;
+}
+
+h2 {
+  color: #c22575;
+  margin-top: 0;
 }
 
 button {
-  background-color: #007bff;
+  background: linear-gradient(135deg, #ff5c9e, #d63384);
   color: white;
   border: none;
-  padding: 10px 18px;
+  padding: 11px 22px;
   font-size: 16px;
-  border-radius: 5px;
+  font-weight: bold;
+  border-radius: 8px;
   cursor: pointer;
+  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
-  background-color: #0056b3;
+  background: linear-gradient(135deg, #e64980, #b8256c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(214, 51, 132, 0.35);
 }
 
 table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 10px;
+  margin-top: 12px;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
 th, td {
-  border: 1px solid #ddd;
-  padding: 10px;
+  border-bottom: 1px solid #f8e1eb;
+  padding: 12px 14px;
   text-align: left;
 }
 
 th {
-  background-color: #007bff;
+  background: linear-gradient(135deg, #ff5c9e, #d63384);
   color: white;
+}
+
+tr:hover td {
+  background-color: #fff5f8;
 }
